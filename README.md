@@ -77,6 +77,7 @@ flowchart TD
 
 **Note:** This is a proposed AWS architecture. The current prototype uses LocalStorage and does not have an active AWS integration.
 
+
 ### Proposed Workflow
 
 1. Students access the website through a browser.
