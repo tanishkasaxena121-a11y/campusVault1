@@ -56,6 +56,27 @@ The proposed cloud architecture uses the following AWS services:
 - Amazon DynamoDB: Storing resource information and metadata.
 - Amazon S3: Storing academic files and documents.
 
+
+### AWS Architecture Diagram
+
+```mermaid
+flowchart TD
+    A[Students / Browser]
+    B[AWS Amplify - Frontend Hosting]
+    C[Amazon API Gateway]
+    D[AWS Lambda]
+    E[Amazon DynamoDB - Resource Details]
+    F[Amazon S3 - Academic Files]
+
+    A --> B
+    A --> C
+    C --> D
+    D --> E
+    D --> F
+```
+
+**Note:** This is a proposed AWS architecture. The current prototype uses LocalStorage and does not have an active AWS integration.
+
 ### Proposed Workflow
 
 1. Students access the website through a browser.
