@@ -630,6 +630,21 @@ button, a {
     margin-top: 20px;
 }
 
+.resource-toolbar {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+    position: relative;
+    z-index: 10;
+    pointer-events: auto;
+}
+
+.resource-toolbar input {
+    flex: 1;
+    pointer-events: auto;
+    cursor: text;
+}
+
 /* =================================
    UPLOAD SECTION
 ================================= */
@@ -992,4 +1007,36 @@ button, a {
     border: 1px dashed #cbd5e1;
     padding: 35px;
     border-radius: 12px;
+}
+
+.resource-toolbar {
+    position: relative !important;
+    z-index: 9999 !important;
+}
+
+.resource-toolbar input {
+    position: relative !important;
+    z-index: 10000 !important;
+    pointer-events: auto !important;
+    user-select: text !important;
+}
+
+.dashboard-search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.dashboard-search input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.dashboard-search input::placeholder {
+    color: #9aa7ba;
 }

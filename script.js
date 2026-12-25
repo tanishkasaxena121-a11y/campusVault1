@@ -298,10 +298,24 @@ document.addEventListener("DOMContentLoaded", () => {
     );
 
     // Initialize application
-    assignSampleCategories();
+  assignSampleCategories();
+loadSavedResources();
 
-    loadSavedResources();
+// SEARCH AND CATEGORY FILTER
+searchInput.addEventListener("input", filterResources);
+categoryFilter.addEventListener("change", filterResources);
 
+filterResources();
+
+const heroSearch = document.getElementById("heroSearch");
+
+heroSearch.addEventListener("input", function () {
+    document.getElementById("searchInput").value = this.value;
     filterResources();
+
+    document.getElementById("resources").scrollIntoView({
+        behavior: "smooth"
+    });
+});
 
 });
